@@ -1,10 +1,9 @@
 {
    "scripts": {
-    "cy:open": "cypress open --e2e --browser chrome",
-    "cy:run": "cypress run"
-  },
-
-  "devDependencies": {
-    "cypress": "^15.9.0"
-  }
+      "cy:open": "cypress open --e2e --browser chrome",
+      "cy:run": "cypress run"
+   },
+   "devDependencies": {
+      "cypress": "^15.10.0"
+   }
 }
